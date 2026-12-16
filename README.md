@@ -1,5 +1,6 @@
 Ice texture:
 https://ambientcg.com/view?id=Ice002
+
 metal texture:
 https://ambientcg.com/view?id=Metal055A
 
@@ -9,7 +10,7 @@ https://ambientcg.com/view?id=Metal055A
 <img width="522" height="284" alt="image" src="https://github.com/user-attachments/assets/f7e20950-b4e7-4519-b000-b57057061689" />
 <img width="458" height="167" alt="image" src="https://github.com/user-attachments/assets/5f889ec7-a5f2-49d1-b709-4046081a6f07" />
 
-I implemented reflections using a cubemap, 
+I implemented reflections by sampling a cubemap based on the view direction and normal vector, then adding it to the final color by putting it in the emission input. This allows it to reflect the sky, and is very important for accurately depicting the reflectiveness of the ice on a skating rink.
 
 <img width="728" height="365" alt="image" src="https://github.com/user-attachments/assets/682c3c46-f242-40da-b50c-1bd9eb863a29" />
 <img width="719" height="389" alt="image" src="https://github.com/user-attachments/assets/b0d4820b-c7b5-43ea-ad41-1bb99b332542" />
@@ -21,8 +22,8 @@ I also implemented normal mapping and roughness mapping to improve the detail of
 <img width="515" height="314" alt="image" src="https://github.com/user-attachments/assets/ba57fa5d-8648-4bf1-ab86-70106ff255dc" />
 <img width="596" height="419" alt="image" src="https://github.com/user-attachments/assets/ba2a5ac2-9bef-48a1-beb1-25c410864a3e" />
 
-I created a transparency effect for the glass barriers around the rink. To do this, I enabled the transparency option in the shadergraph settings, and allowed the alpha to be set to a float. I also allowed for a tint effect by sampling a texture, multiplying it by an input, and adding it to the scene color. This can allow a colored texture to be slightly visible, adding for more detail and fidelity.
-
+I created a transparency effect for the glass barriers around the rink. To do this, I enabled the transparency option in the shadergraph settings, and allowed the alpha to be set to a float. I also allowed for a tint effect by sampling a texture, multiplying it by an input, and adding it to the scene color. This can allow a colored texture to be slightly visible, adding for more detail and fidelity. This is perfect for the glass barriers, because they have texture due to the scratching and wear from the many impacts they take during games. This shader also has roughness and metallicity, making a more accurate shine on the glass.
+ 
 ## Rim Lighting (second half of course)
 <img width="256" height="292" alt="image" src="https://github.com/user-attachments/assets/24a23b07-2614-4052-8d64-302574fbaea6" />
 <img width="605" height="374" alt="image" src="https://github.com/user-attachments/assets/18113461-9cff-45aa-b143-010e92737587" />
