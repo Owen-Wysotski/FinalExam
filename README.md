@@ -37,3 +37,7 @@ I implemented a rim lighting effect by creating a fresnel outline with a dot pro
 
 I implemented a simple diffuse and ambient shader, using HLSL code in a custom function to create the ambient light effect in a shadergraph. This shader also has a texture input with tiling settings. This shader is useful for the walls around the rink, because it accurately simulates light from a single light source, which is fitting for an outdoor rink such as this one. The tiling options are also very useful as the walls are different sizes, and tiling allows the same texture to be used on each while staying correctly sized.
 
+
+## Final Result with all shaders:
+<img width="2560" height="1600" alt="image" src="https://github.com/user-attachments/assets/ffe34229-546d-4965-8258-c1e7be44d59c" />
+
