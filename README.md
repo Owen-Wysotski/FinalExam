@@ -29,8 +29,7 @@ I created a transparency effect for the glass barriers around the rink. To do th
 <img width="605" height="374" alt="image" src="https://github.com/user-attachments/assets/18113461-9cff-45aa-b143-010e92737587" />
 <img width="976" height="404" alt="image" src="https://github.com/user-attachments/assets/abc5ee9e-1066-45d8-9021-1fb11187063b" />
 
-
-This rim lighting effect will be especially useful for distinguishing between which player is under your control. In this game, you frequently swap control of different players, meaning that it's very important that there are very noticeable signifiers to draw your attention to the correct player. Not only does this rim lighting effect use the emission channel to add a bright glow around players, but it pulses the rim power using sin(time), creating a movement that draws even more attention to it. It also has a parameter for rim colour, so that during couch co-op, each player can have a rim color unique to them.
+I implemented a rim lighting effect by creating a fresnel outline with a dot product of the view direction and normal direction, inverting it, and powering it to make the rim smaller. This rim lighting effect will be especially useful for distinguishing between which player is under your control. In this game, you frequently swap control of different players, meaning that it's very important that there are very noticeable signifiers to draw your attention to the correct player. Not only does this rim lighting effect use the emission channel to add a bright glow around players, but it pulses the rim power using sin(time), creating a movement that draws even more attention to it. It also has a parameter for rim colour, so that during couch co-op, each player can have a rim color unique to them.
 
 ## Simple Diffuse Ambient (first half of course)
 <img width="681" height="148" alt="image" src="https://github.com/user-attachments/assets/86ad187f-7e07-4c75-8855-326275304677" />
