@@ -9,7 +9,7 @@ https://ambientcg.com/view?id=Ice002
 
 <img width="728" height="365" alt="image" src="https://github.com/user-attachments/assets/682c3c46-f242-40da-b50c-1bd9eb863a29" />
 
-I also implemented normal mapping and roughness mapping to improve the detail of the ice texture. It's not super noticable with this specific texture, so here is an image with the main texture disabled. This effect will look especially good when the game uses an ice texture that includes skate marks, which will make a larger difference in the normal map. Although I unfortunately wasn't able to find a good enough ice texture to convey this during this exam.
+I also implemented normal mapping and roughness mapping to improve the detail of the ice texture, modernizing it further. It's not super noticable with this specific texture, so here is an image with the main texture disabled. This effect will look especially good when the game uses an ice texture that includes skate marks, which will make a larger difference in the normal map. Although I unfortunately wasn't able to find a good enough ice texture to convey this during this exam.
 
 ## Transparency
 
