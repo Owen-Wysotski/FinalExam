@@ -22,9 +22,6 @@
             "m_Id": "7b168dc7a52549919311d75afeb9fb69"
         },
         {
-            "m_Id": "5078e5948ea747afa2faf95a38015c4c"
-        },
-        {
             "m_Id": "1cf194f6eda94cfebc0fb33a991f731f"
         },
         {
@@ -481,8 +478,8 @@
     ],
     "m_VertexContext": {
         "m_Position": {
-            "x": 151.33331298828126,
-            "y": -170.0
+            "x": 320.0,
+            "y": -155.33334350585938
         },
         "m_Blocks": [
             {
@@ -498,8 +495,8 @@
     },
     "m_FragmentContext": {
         "m_Position": {
-            "x": 151.33331298828126,
-            "y": 29.999982833862306
+            "x": 320.0,
+            "y": 44.666656494140628
         },
         "m_Blocks": [
             {
@@ -1142,9 +1139,6 @@
         },
         {
             "m_Id": "7b168dc7a52549919311d75afeb9fb69"
-        },
-        {
-            "m_Id": "5078e5948ea747afa2faf95a38015c4c"
         }
     ]
 }
@@ -1809,44 +1803,6 @@
         "e32": 0.0,
         "e33": 1.0
     }
-}
-
-{
-    "m_SGVersion": 0,
-    "m_Type": "UnityEditor.ShaderGraph.Internal.Texture2DShaderProperty",
-    "m_ObjectId": "5078e5948ea747afa2faf95a38015c4c",
-    "m_Guid": {
-        "m_GuidSerialized": "2d268905-b151-441d-b7e5-33bd36492663"
-    },
-    "promotedFromAssetID": "",
-    "promotedFromCategoryName": "",
-    "promotedOrdering": -1,
-    "m_Name": "metallic",
-    "m_DefaultRefNameVersion": 1,
-    "m_RefNameGeneratedByDisplayName": "metallic",
-    "m_DefaultReferenceName": "_metallic",
-    "m_OverrideReferenceName": "",
-    "m_GeneratePropertyBlock": true,
-    "m_UseCustomSlotLabel": false,
-    "m_CustomSlotLabel": "",
-    "m_DismissedVersion": 0,
-    "m_Precision": 0,
-    "overrideHLSLDeclaration": false,
-    "hlslDeclarationOverride": 0,
-    "hideConnector": false,
-    "m_Hidden": false,
-    "m_PerRendererData": false,
-    "m_customAttributes": [],
-    "m_Value": {
-        "m_SerializedTexture": "",
-        "m_Guid": ""
-    },
-    "isMainTexture": false,
-    "useTilingAndOffset": false,
-    "useTexelSize": true,
-    "isHDR": false,
-    "m_Modifiable": true,
-    "m_DefaultType": 0
 }
 
 {
